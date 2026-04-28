@@ -1003,13 +1003,7 @@ with gr.Blocks(title="PhytoScan AI") as demo:
 # ── Launch ────────────────────────────────────────────────────
 if __name__ == "__main__":
     demo.launch(
-        server_name="127.0.0.1",
-        server_port=7861,
-        inbrowser=True,
-        css=css,
-        theme=gr.themes.Base(
-            primary_hue="green",
-            neutral_hue="slate",
-            font=gr.themes.GoogleFont("Syne")
-        )
+        server_name="0.0.0.0",   # IMPORTANT
+        server_port=int(os.environ.get("PORT", 7861)),  # IMPORTANT
+        inbrowser=False,
     )
