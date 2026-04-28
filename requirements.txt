@@ -1,0 +1,7 @@
+torch
+torchvision
+timm
+gradio
+albumentations
+Pillow
+numpy
